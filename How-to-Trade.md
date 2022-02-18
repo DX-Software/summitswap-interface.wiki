@@ -34,4 +34,5 @@ When you are ready, click the **Confirm Swap** button. Your wallet will ask you 
 
 7. Done! You can click **View on BscScan** to see your transaction details on the explorer.
 
-![6](https://user-images.githubusercontent.com/48702437/154678805-76fa7501-f0d8-4120-9c62-5289ad9ac6a7.png)
+![6](https://user-images.githubusercontent.com/48702437/154679007-8dcd3750-effc-4d64-b645-3e5a074569ce.png)
+
