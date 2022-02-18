@@ -1,4 +1,4 @@
-# SummitSwap
+# SummitSwap Introduction
 Welcome to SummitSwap - Decentralised Cryptocurrency Exchange - The next evolution DeFi exchange on Binance Smart Chain (BSC) - Refer your friends, become an influencer and trade trusted tokens.
 
 ## Trade
