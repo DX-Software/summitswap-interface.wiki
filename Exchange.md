@@ -1,4 +1,3 @@
-# Exchange
 SummitSwap is an Automated Market Maker (AMM), and the Exchange is at the heart of SummitSwap. SummitSwap is decentralised cryptocurrency exchange on the BNB Smart Chain, and as statistics tell, the popular Decentralized Exchange (DEX)!
 
 The SummitSwap Exchange offers several features that support decentralized trading:
