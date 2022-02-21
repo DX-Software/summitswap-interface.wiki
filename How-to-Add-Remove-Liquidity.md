@@ -9,7 +9,7 @@ You can easily trade for any tokens you need. Visit our [How to Trade on SummitS
 
 In this example, we will add liquidity using BNB and KODA.
 
-1. Visit the [Liquidity page](https://summitswap.finance/#/pool)
+1. Visit the [Liquidity page](https://summitswap.finance/#/pool).
 
 ![1](https://user-images.githubusercontent.com/48702437/154907714-e166f5ee-7208-4776-9b21-a4930cfb2ad9.png)
 
@@ -47,4 +47,35 @@ In this example, we will add liquidity using BNB and KODA.
 
 9. Soon after, you will see your LP Token balance at the bottom of the page.
 
-You can repeat the above steps to add more liquidity, or add liquidity to different pairs.
+You can repeat the above steps to add more liquidity or add liquidity to different pairs.
+
+## Removing liquidity
+To remove liquidity.
+
+1. Visit the [Liquidity page](https://summitswap.finance/#/pool).
+
+2. Click on the pair you want to remove liquidity from under “Your Liquidity".
+
+![1](https://user-images.githubusercontent.com/48702437/154911222-c89eaea7-3a9c-49aa-a5db-9aa29102d8e0.png)
+
+3. Click **Remove**. A new modal will appear.
+
+![2](https://user-images.githubusercontent.com/48702437/154911236-3470cf19-c8fa-4ad3-ae35-c14e14d9c071.png)
+
+4. Use the buttons or slider to choose how much liquidity you want to remove. Choose **MAX** to remove all of your liquidity from this pair.
+
+![3](https://user-images.githubusercontent.com/48702437/154911271-51c060d9-59b2-40d6-bd57-4019e44c90cb.png)
+
+5. Click **Approve**. Your wallet will ask you to sign the action.
+
+![4](https://user-images.githubusercontent.com/48702437/154911293-d4711b0d-9c92-431b-b981-d729b092ed32.png)
+
+6. The **Remove** button will light up. Click to proceed.
+
+![5](https://user-images.githubusercontent.com/48702437/154911310-063b081f-ae63-4dec-9794-0520357d954b.png)
+
+7. A window will appear showing how many tokens you will receive. Click Confirm. Your wallet will ask you to confirm the action.
+
+![6](https://user-images.githubusercontent.com/48702437/154911335-13994492-54ec-42e4-9675-88f0f34f3104.png)
+
+8. After the transaction is confirmed. You will receive two of the tokens from your pair. And if you haven't removed all of your liquidity, your remaining liquidity value will be updated on "Liquidity" page.
