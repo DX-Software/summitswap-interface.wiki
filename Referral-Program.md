@@ -9,28 +9,55 @@ For each coin, the user can have a different referral and each coin has differen
 ## Roles
 
 ### Coin Manager
-Coin Manager and Owner will be the one who specifies the referral reward percentages and first trade percentages for all the coins. For example, KODA Coin reward percentages is 5% and 2% first trade reward. So when User A refer User B with Koda Coin's referral link, for each trade to KODA Coin that User B make, User A will get 5% * Koda Coin as a reward. and User B will get 2% * Koda Coin as a reward (for the first time only).
+Coin Manager and Owner will be the one who specifies the referral reward percentages and first trade percentages for all the coins. For example, KODA Coin reward percentages are 5% and 2% first trade reward. So when User A refers User B with Koda Coin's referral link, for each trade to KODA Coin that User B makes, User A will get 5% * Koda Coin as a reward. and User B will get 2% * Koda Coin as a reward (for the first time only).
 
 Coin Manager will be the one who add/remove Lead Influencer per Coin and Lead Influencer will get extra reward as a Lead Influencer.
 For example, Coin Manager set User A as Koda Coin Lead Influencer with Lead Reward 5%, and Lead Influencer for AAAA Coin is User B with Lead Reward 3%.
 
 Coin Manager can also specify a promotion for a higher percentage of referral fee for a certain interval, between a defined start promotion date and end promotion date.
 
-For example, The normal referral fee is 1%. Promotion will start at 1st Jan 2022 until 1st Feb 2022 with percentage of increase is 100%. So between 1st Jan to 1st Feb, the referral fee will be 2% (increase 100%).
+For example, The normal referral fee is 1%. Promotion will start at 1st Jan 2022 until 1st Feb 2022 with the percentage of increase is 100%. So between 1st Jan to 1st Feb, the referral fee will be 2% (increase 100%).
 
 ### Lead Influencer and Sub Influencer
 Lead Influencer will get Extra Reward when he/she refer another user to trade.
-For example, user A is using Lead Influencer Link as referral. So when user A trade, Lead Influencer will get **Lead Influencer Reward + Referral Reward**.
+For example, user A is using Lead Influencer Link as a referral. So when user A trade, Lead Influencer will get **Lead Influencer Reward + Referral Reward**.
 
-Lead Influencer can add/remove Sub Influencers to help him/her refer others. So when Sub Influencer refer another user, Lead Influencer will get the reward too. The reward of Sub Influencer is set by Lead Influencer, Lead Influencer can specify how many percentages of his/her reward will be shared to his/her Sub Influencer. To add Sub Influencer, Lead Influencer need Sub Influencer to accept him/her as a LeadInfluencer and Sub Influencer cannot have multiple Lead for the same token. If Sub Influencer accept another Lead Influencer as a Lead and the other Lead Influencer add Sub Influencer as his/her Sub Influencer, then the previous Lead Influencer will be no longer his/her Lead Influencer
+Lead Influencer can add/remove Sub Influencers to help him/her refer others. So when Sub Influencer refer another user, the Lead Influencer will get the reward too. The reward of Sub Influencer is set by Lead Influencer, Lead Influencer can specify how many percentages of his/her reward will be shared with his/her Sub Influencer. To add Sub Influencer, Lead Influencer needs Sub Influencer to accept him/her as a Lead Influencer and Sub Influencer cannot have multiple Lead for the same token. If Sub Influencer accept another Lead Influencer as a Lead and the other Lead Influencer add Sub Influencer as his/her Sub Influencer, then the previous Lead Influencer will be no longer his/her Lead Influencer
 
 Here is an example of how it works:
 * User B (Sub Influencer to be) accept User A as his/her Lead Influencer.
 * Lead Influencer add User B as Sub Influencer and set 30% of his/her reward percentages will be shared to User B.
-* When Sub Influencer refer User C and for every trade that User C make, Sub Influencer will get **30% of Lead Influencer Reward + Referral Reward** and Lead Influencer will get **70% Lead Influencer Reward + Referral Reward**.
+* When Sub Influencer refers User C and for every trade that User C makes, Sub Influencer will get **30% of Lead Influencer Reward + Referral Reward** and Lead Influencer will get **70% Lead Influencer Reward + Referral Reward**.
 
 ### Referrer
-Referrer is the user who refer the other user. Referrer can refer user per Coin. For example, User A refer Koda Coin to User B, and User B can be referred by other User with a different Coin. If the Referee make a Trade, Referrer will get reward percentages according to the percentages that has been set by Coin Manager.
+A referrer is a user who refers the other user. A referrer can refer a user per Coin. For example, User A refers Koda Coin to User B, and User B can be referred by another User with a different Coin. If the Referee makes a Trade, Referrer will get reward percentages according to the percentages that has been set by Coin Manager.
 
 ### Referee
-Referee is the user who get referred, and Referee will get reward for the first trade. The reward will automatically transfer to user when user do the first Trade.
+A referee is a user who gets referred, and Referee will get reward for the first trade. The reward will automatically transfer to the user when a user does the first Trade.
+
+## How to Refer Others
+1. Go to the referral page [here](https://summitswap.finance/#/referral).
+
+![1](https://user-images.githubusercontent.com/48702437/155063133-b6af4d88-a643-4157-a0e5-790d2209eae1.png)
+
+2. Select the output token that you want to refer to.
+
+![2](https://user-images.githubusercontent.com/48702437/155063515-7e3390b9-5bbf-494d-9664-4ff8fb572282.png)
+
+3. Copy the referral link to your friend that you want to refer.
+
+![3](https://user-images.githubusercontent.com/48702437/155063564-79fab521-1767-4797-9316-cdae246228b9.png)
+
+4. If your friend makes a trade with the output coin and referral link that you refer for the first time, your friend will be recorded as your referee, your friend will get the first trade reward and you will get your referral reward. And for every trade that your friend makes for the output coin that you refer, you will also get the referral reward.
+
+## How to Claim Referral Reward
+1. Go to the referral page [here](https://summitswap.finance/#/referral).
+
+2. You can convert the token before you claim, the available token to convert are BNB, BUSD, and Kapex. You can convert it to KAPEX without fee, or convert it to BNB or BUSD with fees (10% - 15% fees respectively).
+
+![7](https://user-images.githubusercontent.com/48702437/155073180-72d2e973-c058-4040-a514-30a8782c62f7.png)
+
+3. Click on the claim button on the reward you want to claim.
+
+![5](https://user-images.githubusercontent.com/48702437/155070909-a7e91d06-895b-43fc-9de2-dce5801ac7a0.png)
+
