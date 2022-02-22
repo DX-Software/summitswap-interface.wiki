@@ -4,8 +4,8 @@
 
 When you make a token swap (trade) on the exchange you will pay a **?** trading fee, which is broken down as follows:
 
-**?** % - Returned to Liquidity Pools in the form of a fee reward for liquidity providers.
+**0.17%** - Returned to Liquidity Pools in the form of a fee reward for liquidity providers.
 
-**?** % - Sent to the SummitSwap Treasury.
+**0.03%** - Sent to the SummitSwap Treasury.
 
-**?** % - Sent towards SummitSwap buyback and burn.
+**0.05%** - Sent towards SummitSwap buyback and burn.
