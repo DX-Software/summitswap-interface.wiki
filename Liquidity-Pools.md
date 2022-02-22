@@ -12,15 +12,15 @@ You can also redeem your funds at any time by removing your liquidity.
 ## Liquidity Providers earn trading fees
 Providing liquidity gives you a reward in the form of trading fees when people use your liquidity pool. 
 
-Whenever someone trades on SummitSwap, the trader pays a **?**% fee, of which **?**% is added to the Liquidity Pool of the swap pair they traded on.
+Whenever someone trades on SummitSwap, the trader pays a 0.25% fee, **of which 0.17%** is added to the Liquidity Pool of the swap pair they traded on.
 
 For example:
 * There are 10 LP tokens representing 10 KODA and 10 BNB tokens.
 * 1 LP token = 1 KODA + 1 BNB
 * Someone trades 10 KODA for 10 BNB.
 * Someone else trades 10 BNB for 10 KODA.
-* The KODA/BNB liquidity pool now has **?** KODA and **?** BNB.
-* Each LP token is now worth **?** KODA + **?** BNB.
+* The KODA/BNB liquidity pool now has 10.017 KODA and 10.017 BNB.
+* Each LP token is now worth 1.00017 KODA + 1.00017 BNB.
 
 ## Impermanent Loss
 Providing liquidity is not without risk, as you may be exposed to impermanent loss.
