@@ -43,9 +43,9 @@ In this example, we will add liquidity using BNB and KODA.
 
 8. Your wallet will ask you for confirmation. Confirm your transaction from your wallet.
 
-![9](https://user-images.githubusercontent.com/48702437/154907908-8787e372-3d87-493d-96c2-1868fb3241aa.png)
-
 9. Soon after, you will see your LP Token balance at the bottom of the page.
+
+![9](https://user-images.githubusercontent.com/48702437/154907908-8787e372-3d87-493d-96c2-1868fb3241aa.png)
 
 You can repeat the above steps to add more liquidity or add liquidity to different pairs.
 
@@ -76,6 +76,6 @@ To remove liquidity.
 
 7. A window will appear showing how many tokens you will receive. Click Confirm. Your wallet will ask you to confirm the action.
 
-8. After the transaction is confirmed. You will receive two of the tokens from your pair. And if you haven't removed all of your liquidity, your remaining liquidity value will be updated on "Liquidity" page.
-
 ![6](https://user-images.githubusercontent.com/48702437/154911335-13994492-54ec-42e4-9675-88f0f34f3104.png)
+
+8. After the transaction is confirmed. You will receive two of the tokens from your pair. And if you haven't removed all of your liquidity, your remaining liquidity value will be updated on "Liquidity" page.
