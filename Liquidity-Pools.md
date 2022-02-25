@@ -20,7 +20,7 @@ For example:
 * Someone trades 10 KODA for 10 BNB.
 * Someone else trades 10 BNB for 10 KODA.
 * The KODA/BNB liquidity pool now has 10.0166 KODA and 10.0166 BNB.
-* Each LP token is now worth 1.000166 KODA + 1.000166 BNB.
+* Each LP token is now worthing 1.000166 KODA + 1.000166 BNB.
 
 ## Impermanent Loss
 Providing liquidity is not without risk, as you may be exposed to impermanent loss.
