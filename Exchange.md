@@ -1,9 +1,9 @@
-SummitSwap is an Automated Market Maker (AMM), and the Exchange is at the heart of SummitSwap. SummitSwap is decentralised cryptocurrency exchange on the BNB Smart Chain, and as statistics tell, the popular Decentralized Exchange (DEX)!
+SummitSwap is an Automated Market Maker (AMM), and the Exchange is at the heart of SummitSwap. SummitSwap is a decentralised cryptocurrency exchange on the BNB Smart Chain, and as statistics tell, the popular Decentralised Exchange (DEX)!
 
-The SummitSwap Exchange offers several features that support decentralized trading:
+The SummitSwap Exchange offers several features that support decentralised trading:
 
 ## Swapping/Trading
-SummitSwap lets users trade without the need to go through a Centralized Exchange. Everything you do on SummitSwap is routed directly through your own wallet—no need to trust someone else with your coins!
+SummitSwap lets users trade without the need to go through a Centralised Exchange. Everything you do on SummitSwap is routed directly through your own wallet—no need to trust someone else with your coins!
 
 ## Liquidity Pools
 You can only swap tokens on SummitSwap if there is enough liquidity for those tokens. If nobody has added much liquidity for the token or tokens you want to swap, it will be difficult, expensive, or impossible to do so.
