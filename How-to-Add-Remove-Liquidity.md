@@ -76,6 +76,6 @@ To remove liquidity.
 
 7. A window will appear showing how many tokens you will receive. Click Confirm. Your wallet will ask you to confirm the action.
 
-![6](https://user-images.githubusercontent.com/48702437/154911335-13994492-54ec-42e4-9675-88f0f34f3104.png)
-
 8. After the transaction is confirmed. You will receive two of the tokens from your pair. And if you haven't removed all of your liquidity, your remaining liquidity value will be updated on "Liquidity" page.
+
+![6](https://user-images.githubusercontent.com/48702437/154911335-13994492-54ec-42e4-9675-88f0f34f3104.png)
