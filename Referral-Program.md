@@ -19,23 +19,23 @@ Coin Manager can also specify a promotion for a higher percentage of referral fe
 For example, The normal referral fee is 1%. Promotion will start on 1st Jan 2022 until 1st Feb 2022 with the percentage of increase is 100%. So between 1st Jan to 1st Feb, the referral fee will be 2% (increase 100%).
 
 ### Lead Influencer and Sub Influencer
-Lead Influencer will get Extra Rewards when he/she refer another user to trade.
+Lead Influencer will get Extra Rewards when he/she refers another user to trade.
 For example, user A is using Lead Influencer Link as a referral. So when user A trades, Lead Influencer will get **Lead Influencer Reward + Referral Reward**.
 
-Lead Influencer can add/remove Sub Influencers to help him/her refer others. So when Sub Influencer refers another user, the Lead Influencer will get the reward too. The reward of Sub Influencer is set by Lead Influencer, Lead Influencer can specify how many percentages of his/her reward will be shared with his/her Sub Influencer. To add Sub Influencer, Lead Influencer needs Sub Influencer to accept him/her as a Lead Influencer and Sub Influencer cannot have multiple Lead for the same token. If Sub Influencer accept another Lead Influencer as a Lead and the other Lead Influencer add Sub Influencer as his/her Sub Influencer, then the previous Lead Influencer will be no longer his/her Lead Influencer
+Lead Influencer can add/remove Sub Influencers to help him/her refer others. So when a Sub Influencer refers to another user, the Lead Influencer will get the reward too. The reward of Sub Influencer is set by the Lead Influencer, Lead Influencer can specify how many percentages of his/her reward will be shared with his/her Sub Influencer. To add Sub Influencer, Lead Influencer needs Sub Influencer to accept him/her as a Lead Influencer and Sub Influencer cannot have multiple Lead for the same token. If Sub Influencer accepts another Lead Influencer as a Lead and the other Lead Influencer add Sub Influencer as his/her Sub Influencer, then the previous Lead Influencer will be no longer his/her Lead Influencer
 
 Here is an example of how it works:
 * Coin Manager set User A as Lead Influencer with Lead Influencer Reward 10%.
-* User B (Sub Influencer to be) accept User A as Lead Influencer.
+* User B (Sub Influencer to be) accepts User A as Lead Influencer.
 * Lead Influencer adds User B as Sub Influencer
 * Lead Influencer set 30% reward for Sub Influencer and 70% for Lead Influencer
 * So when Sub Influencer refers User C and for every trade that User C makes, Sub Influencer will get **30% of Lead Influencer Reward (10%) + Referral Reward** and Lead Influencer will get **70% of Lead Influencer Reward (10%) + Referral Reward**.
 
 ### Referrer
-A referrer is a user who refers the other user. A referrer can refer a user per Coin. For example, User A refers Koda Coin to User B, and User B can be referred by another User with a different Coin. If the Referee makes a Trade, Referrer will get reward percentages according to the percentages that has been set by Coin Manager.
+A referrer is a user who refers the other user. A referrer can refer a user per Coin. For example, User A refers Koda Coin to User B, and User B can be referred by another User with a different Coin. If the Referee makes a Trade, Referrer will get reward percentages according to the percentages that have been set by Coin Manager.
 
 ### Referee
-A referee is a user who gets referred, and Referee will get reward for the first trade. The reward will automatically transfer to the user when a user does the first Trade.
+A referee is a user who gets referred, and Referee will get a reward for the first trade. The reward will automatically be transferred to the referee when the referee does the first Trade.
 
 ## How to Refer Others
 1. Go to the referral page [here](https://summitswap.finance/#/referral).
