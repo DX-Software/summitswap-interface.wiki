@@ -26,7 +26,7 @@ Your "From" currency amount will be estimated automatically. You can also type y
 
 ![4](https://user-images.githubusercontent.com/48702437/154889665-edd66529-3d88-4050-81e9-91e920bb5e26.png)
 
-6. A window with more details will appear. Check the details are correct.
+6. A window with more details will appear. Check if the details are correct.
 
 ![5](https://user-images.githubusercontent.com/48702437/154889684-ef0dbd33-0e2a-420f-a231-1e360c0baf09.png)
 
