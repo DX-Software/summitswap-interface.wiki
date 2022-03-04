@@ -1,6 +1,11 @@
 # SummitSwap Introduction
 Welcome to SummitSwap - Decentralised Cryptocurrency Exchange - The next evolution DeFi exchange on Binance Smart Chain (BSC) - Refer your friends, become an influencer and trade trusted tokens.
 
+## Audited by 0xGuard
+
+Audit report [HERE](https://github.com/0xGuard-com/audit-reports/blob/master/summit-swap/SummitSwap-audit-report.pdf
+)
+
 ## Trade
 Instantly swap crypto tokens: no registration or account needed.
 
